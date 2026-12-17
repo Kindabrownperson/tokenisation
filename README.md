@@ -1,10 +1,22 @@
 # Tokenisation lab
 
-Initial research snapshot • 17 December 2026
+## The token cost of protecting Python source code
 
-[Working paper (PDF)](Tokenisation.pdf) · [Paper (Markdown)](Tokenisation.md) · [Hexadecimal results](hex.md)
+**Shaan Jhanji · Working paper · 17 December 2026**
 
-On one Python calculator, two-character hexadecimal IDs increased token counts by 6.98% to 14.12% across three public vocabularies. The proposed use of private dictionaries for obfuscation remains untested. This snapshot excludes local Git history and external vocabularies. The paper references the original local commits.
+[Read the paper (PDF)](paper/Python_Code_Protection.pdf) · [Download the data and replication scripts (ZIP)](paper/Python_Code_Protection_Supplement.zip) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25317479)
+
+On a 305-byte Python calculator, replacing built-ins and arithmetic operators with bare hexadecimal IDs increased input tokens by 6.98% to 14.12% across three vocabularies. A separate Market Orbit trial reported recovery of eight out of ten substitutions without the dictionary.
+
+The [AES-GCM benchmark](encryption/) measures the cost of putting encrypted Base64 text into a model prompt. Decrypting at an authorised endpoint before tokenisation preserves the original input count. The [variable masking study](variable-hiding/) examines what readers can infer from renamed code.
+
+### Suggested citation
+
+Jhanji, S. (2026) *The token cost of protecting Python source code*. Working paper. Zenodo. https://doi.org/10.5281/zenodo.25317479
+
+### Earlier experiments
+
+[Initial paper (PDF)](Tokenisation.pdf) · [Initial paper (Markdown)](Tokenisation.md) · [Hexadecimal results](hex.md)
 
 ## Offline demo
 
