@@ -1,0 +1,16 @@
+Encoding: demo
+   262  b'if '
+   274  b'x '
+    62  b'>'
+    32  b' '
+    48  b'0'
+   272  b':\n    print('
+   120  b'x'
+   273  b')\n'
+copies  plain tokens  packed tokens  saved
+     1             8             40    -32
+     2            16             44    -28
+     5            40             44     -4
+    10            80             44     36
+    50           400             56    344
+   100           800             68    732
